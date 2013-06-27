@@ -1,1 +1,33 @@
-Welcome to the PerkEvaluator wiki!
+The Perk Evaluator module is part of the [Perk Tutor](https://github.com/PerkTutor/PerkTutor/wiki) extension. The purpose of the Perk Evaluator module is to review previously recorded procedures, and calculate motion efficiency metrics.
+
+### To replay a saved procedure:
+1. Press the "Import XML File" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the XML file format specified below.
+1. Apply the populated transforms to models of the tools.
+1. Use the VCR-style controls or the slider to play the procedure.
+
+### To compute motion efficiency metrics for a saved procedure:
+1. Press the "Import XML File" button, and select a procedure file to load. This will populate the scene with the relevant transforms.
+1. Add a model of the tissue and select as the "Body surface node". (optional)
+1. Choose the transform associated with the needle and select as the "Needle reference frame" and choose the orientation of the needle. Note: the needle produced by the CreateModels module from the SlicerIGT extension has a "Y" orientation; the OpenIGTLink locator has a "-Z" orientation. (optional)
+1. Change the "Mark Begin" and "Mark End" spin boxes to encompass the relevant portions of the procedure.
+1. Press the "Analyze" button.
+
+### To modify messages associated with a saved procedure:
+1. Press the "Import XML File" button, and select a procedure file to load. This will populate the messages widget with the previouly recorded messages.
+1. To add a message, use the VCR-style controls to navigate to the desired time. Press the "Add Message" button, and enter the name of the message.
+1. To remove a message, select the desired message. Press the "Remove Message" button.
+1. To clear all messages, press the "Clear" Messages button.
+1. To save the messages, press the "Save" button. The procedure will be saved in the XML file format specified below.
+
+### Saved procedure XML file format:
+```xml
+<TransformRecorderLog>
+  <log DeviceName="Name_Of_Tracked_Tool" TimeStampNSec="??" TimeStampSec="??" transform="?? ... ??" type="transform" />
+  ...
+  <log DeviceName="Name_Of_Tracked_Tool" TimeStampNSec="??" TimeStampSec="??" transform="?? ... ??" type="transform" />
+  <log TimeStampSec="??" TimeStampNSec="??" type="message" message="Name_Of_Message_1" />
+  ...
+  <log TimeStampSec="??" TimeStampNSec="??" type="message" message="Name_Of_Message_M" />
+</TransformRecorderLog>
+```
+Note: The string "??" is used to represent a number.
