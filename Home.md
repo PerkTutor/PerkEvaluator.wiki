@@ -1,12 +1,12 @@
 The Perk Evaluator module is part of the [Perk Tutor](https://github.com/PerkTutor/PerkTutor/wiki) extension. The purpose of the Perk Evaluator module is to review previously recorded procedures, and calculate motion efficiency metrics.
 
 ### To replay a saved procedure:
-1. Press the "Import XML File" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the XML file format specified below.
+1. Press the "Import" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the XML file format specified below. Note: The procedure will be imported to the currently selected buffer; if no buffer is currently selected, a new buffer will be automatically created for the procedure.
 1. Apply the populated transforms to models of the tools.
 1. Use the VCR-style controls or the slider to play the procedure.
 
 ### To compute motion efficiency metrics for a saved procedure:
-1. Press the "Import XML File" button, and select a procedure file to load. This will populate the scene with the relevant transforms.
+1. Press the "Import" button, and select a procedure file to load. This will populate the scene with the relevant transforms.
 1. Add a model of the tissue and select as the "Body surface node". (optional)
 1. Choose the transform associated with the needle and select as the "Needle reference frame" and choose the orientation of the needle. Note: the needle produced by the CreateModels module from the SlicerIGT extension has a "Y" orientation; the OpenIGTLink locator has a "-Z" orientation. (optional)
 1. Change the "Mark Begin" and "Mark End" spin boxes to encompass the relevant portions of the procedure.
