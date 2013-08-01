@@ -13,7 +13,7 @@ The Perk Evaluator module is part of the [Perk Tutor](https://github.com/PerkTut
 1. Press the "Analyze" button.
 
 ### To modify messages associated with a saved procedure:
-1. Press the "Import XML File" button, and select a procedure file to load. This will populate the messages widget with the previouly recorded messages.
+1. Press the "Import" button, and select a procedure file to load. This will populate the messages widget with the previouly recorded messages.
 1. To add a message, use the VCR-style controls to navigate to the desired time. Press the "Add Message" button, and enter the name of the message.
 1. To remove a message, select the desired message. Press the "Remove Message" button.
 1. To clear all messages, press the "Clear" Messages button.
