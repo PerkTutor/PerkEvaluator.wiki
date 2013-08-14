@@ -2,7 +2,7 @@ The Perk Evaluator module is part of the [Perk Tutor](https://github.com/PerkTut
 
 ### To replay a saved procedure:
 1. Press the "Import" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the XML file format specified below. Note: The procedure will be imported to the currently selected buffer; if no buffer is currently selected, a new buffer will be automatically created for the procedure.
-1. Apply the populated transforms to models of the tools.
+1. Apply the populated transforms to models of the tools. For example, create needle models using the CreateModels module from the SlicerIGT extension and drag the needle models onto the relevant transforms in the Data module.
 1. Use the VCR-style controls or the slider to play the procedure.
 
 ### To compute motion efficiency metrics for a saved procedure:
