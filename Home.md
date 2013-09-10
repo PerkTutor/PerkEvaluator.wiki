@@ -4,4 +4,4 @@ The Perk Evaluator module is part of the [Perk Tutor](https://github.com/PerkTut
 
 [Interface](https://github.com/PerkTutor/PerkEvaluator/wiki/Interface)
 
-File Formats
+[File Formats](https://github.com/PerkTutor/PerkEvaluator/wiki/File-Formats)
