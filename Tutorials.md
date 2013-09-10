@@ -1,5 +1,5 @@
 ### To replay a saved procedure:
-1. Press the "Import" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the [saved procedure XML file format](https://github.com/PerkTutor/TransformRecorder/wiki/File-Formats). Note: The procedure will be imported to and overwrite the currently selected buffer; if no buffer is currently selected, a new buffer will be automatically created for the procedure.
+1. Press the "Import" button, and select a procedure file to load. This will populate the scene with the relevant transforms. The procedure must be of the [saved procedure XML file format](https://github.com/PerkTutor/PerkEvaluator/wiki/File-Formats). Note: The procedure will be imported to and overwrite the currently selected buffer; if no buffer is currently selected, a new buffer will be automatically created for the procedure.
 1. Apply the populated transforms to models of the tools. For example, create needle models using the CreateModels module from the SlicerIGT extension and drag the needle models onto the relevant transforms in the Data module.
 1. Use the VCR-style controls or the slider to play the procedure.
 
@@ -15,4 +15,4 @@
 1. To add a message, use the VCR-style controls to navigate to the desired time. Press the "Add Message" button, and enter the name of the message.
 1. To remove a message, select the desired message. Press the "Remove Message" button.
 1. To clear all messages, press the "Clear" Messages button.
-1. To save the messages, press the "Save" button. The procedure will be saved in the [saved procedure XML file format](https://github.com/PerkTutor/TransformRecorder/wiki/File-Formats).
+1. To save the messages, press the "Save" button. The procedure will be saved in the [saved procedure XML file format](https://github.com/PerkTutor/PerkEvaluator/wiki/File-Formats).
