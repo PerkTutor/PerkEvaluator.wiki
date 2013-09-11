@@ -15,7 +15,7 @@
   * Slider: Slide to a specific time in the current buffer.  
 
 * Messages: Add messages to the currently selected buffer.
-  * Add Message: Add a message (at time of click) to the current buffer.
+  * Add Message: Add a message (at the time that the slider indicates) to the current buffer.
   * Removed Message: Remove the currently selected message from the current buffer.
   * Clear Messages: Remove all messages from the current buffer.
     
