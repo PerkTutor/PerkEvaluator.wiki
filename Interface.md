@@ -1,4 +1,4 @@
-![Perk Evaluator GUI](https://f.cloud.github.com/assets/3238050/1140928/d632ed50-1ca8-11e3-8c27-1702f66c446a.jpg)
+![Perk Evaluator GUI](https://f.cloud.github.com/assets/3238050/1240824/9de78de4-2a12-11e3-954a-90dc8252efbe.jpg)
 
 ### Display:
 
@@ -31,3 +31,5 @@
 
 * Results: Produces the results of the analysis and metric computation.
   * Analyze: Analyze the buffer and compute the available metrics.
+  * Copy: Copy the metrics from the metrics table to the operating system's clipboard.
+  * Trace Trajectories: Whether curves tracing out the tools' trajectories should be drawn.
