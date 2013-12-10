@@ -8,3 +8,9 @@ To improve the flexibility of the Perk Evaluator, it would be nice if there were
 * Short-term: Copy and paste script in python interactor, and produce result there
 * Medium-term: Let user select a folder from which scripts for metric calculation can be read
 * Long-term: Move "core" metrics to python scripts and include them with the Perk Tutor by default
+
+### Pre-Commit Discussion
+@ungi, @mholden8 on Dec 10, 2013
+* User configurable metrics written in python scripts can now be added (user must select folder storing python script files)
+* Default metrics are calculated on their own
+* Python metric scripts are not distributed with the PerkTutor - users are responsible for creating/copying scripts on their own (see http://www.github.com/mholden8/PythonMetrics for examples)
