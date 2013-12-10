@@ -10,6 +10,11 @@
 1. Change the "Mark Begin" and "Mark End" spin boxes to encompass the relevant portions of the procedure.
 1. Press the "Analyze" button.
 
+### To add user-configurable metrics:
+1. Create each user-configurable metric in a single python script. See [User-Configurable Metrics](https://github.com/PerkTutor/PerkEvaluator/wiki/User-Configurable-Metrics) for details.
+1. Put all python scripts defining user configurable metrics into a single directory.
+1. Click the "Metrics Directory" button and select the directory in which the python scripts are stored.
+
 ### To modify messages associated with a saved procedure:
 1. Press the "Import" button, and select a procedure file to load. This will populate the messages widget with the previously recorded messages.
 1. To add a message, use the VCR-style controls to navigate to the desired time. Press the "Add Message" button, and enter the name of the message.
