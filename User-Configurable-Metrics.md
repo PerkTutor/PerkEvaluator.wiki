@@ -16,7 +16,10 @@ To improve the flexibility of the Perk Evaluator, it would be nice if there were
 * Python metric scripts are not distributed with the PerkTutor - users are responsible for creating/copying scripts on their own (see http://www.github.com/mholden8/PythonMetrics for example python metric scripts)
 
 ### Python Metric Script Interface
+Each user-configurable metric must be defined in a single python script and follow the template below. 
+
 Note: The class must define all of these methods. See http://www.github.com/mholden8/PythonMetrics for examples.
+
 ```python
 # Class name must be "PerkEvaluatorMetric" for all metrics
 class PerkEvaluatorMetric:
