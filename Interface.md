@@ -1,4 +1,4 @@
-![Perk Evaluator GUI](https://f.cloud.github.com/assets/3238050/1240824/9de78de4-2a12-11e3-954a-90dc8252efbe.jpg)
+![Perk Evaluator GUI](https://f.cloud.github.com/assets/3238050/1724928/21dab6d8-6278-11e3-86ec-36e7a70570d3.jpg)
 
 ### Display:
 
@@ -27,7 +27,8 @@
   * Body Surface Node: A model node representing the tissue of the phantom. Used for computing tissue damage metrics.
   * Needle Reference Frame: The transform which is applied to the needle to displace it into the phantom's coordinate system (all parent transforms are applied in the analysis).
   * Needle Orientation: The direction in which the shaft of the needle is pointed.
-  * Measurement Range: The range of times over which the metrics are computed.    
+  * Measurement Range: The range of times over which the metrics are computed.
+  * Metrics Directory: Directory storing python scripts for user-configurable metrics.    
 
 * Results: Produces the results of the analysis and metric computation.
   * Analyze: Analyze the buffer and compute the available metrics.
