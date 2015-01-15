@@ -14,7 +14,7 @@
 
 ### To add user-configurable metrics:
 1. Create each user-configurable metric in a single python script. See [User-Configurable Metrics](https://github.com/PerkTutor/PerkEvaluator/wiki/User-Configurable-Metrics) for details.
-  * Note: Many commons metrics are available at https://github.com/PerkTutor/PythonMetrics. To get these metrics click on "Download ZIP" (bottom right-hand corner) and unzip the folder.
+  * A collection of common metrics are available: [Download metrics](https://github.com/PerkTutor/PythonMetrics/archive/master.zip) (unzip the folder prior to use).
 1. Put all python scripts defining user configurable metrics into a single directory.
 1. Click the "Metrics Directory" button and select the directory in which the python scripts are stored.
 
