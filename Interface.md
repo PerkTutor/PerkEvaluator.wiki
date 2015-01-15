@@ -1,4 +1,4 @@
-![Perk Evaluator GUI](https://f.cloud.github.com/assets/3238050/1724928/21dab6d8-6278-11e3-86ec-36e7a70570d3.jpg)
+![Perk Evaluator GUI](https://cloud.githubusercontent.com/assets/3238050/5763906/3f59759e-9cbc-11e4-9f97-42491a1b2fbb.jpg)
 
 ### Display:
 
@@ -23,14 +23,25 @@
     
 ### Analysis:
 
+* Perk Evaluator Node: A node storing all of the parameters for evaluating the procedure trajectories
+
 * Measurement Parameters: Parameters to be set before analyzing the buffer and computing metrics.
-  * Body Surface Node: A model node representing the tissue of the phantom. Used for computing tissue damage metrics.
-  * Needle Reference Frame: The transform which is applied to the needle to displace it into the phantom's coordinate system (all parent transforms are applied in the analysis).
-  * Needle Orientation: The direction in which the shaft of the needle is pointed.
+  * Tissue model node: A model node representing the tissue of the anatomy. Used for computing tissue damage metrics.
+  * Needle transform node: The transform which is applied to the needle to displace it into the anatomy's coordinate system (all parent transforms are applied in the analysis).
   * Measurement Range: The range of times over which the metrics are computed.
-  * Metrics Directory: Directory storing python scripts for user-configurable metrics.    
+  * Mark Begin: Start analysis at the current playback time.
+  * Mark End: Halt analysis at the current playback time.
 
 * Results: Produces the results of the analysis and metric computation.
   * Analyze: Analyze the buffer and compute the available metrics.
   * Copy: Copy the metrics from the metrics table to the operating system's clipboard.
   * Trace Trajectories: Whether curves tracing out the tools' trajectories should be drawn.
+
+* Transform Roles: Table of which transform nodes represent the trajectory of each tool.
+
+* Anatomy Roles: Table of which anatomies are represented by which nodes in the scene.
+
+* Advanced: Advanced options for analysis
+  * Metrics Directory: Directory storing python scripts for user-configurable metrics.   
+  * Needle Orientation: The direction in which the shaft of the needle is pointed.
+  * Auto-Update: Whether the analysis parameters should be updated when a new transform buffer is selected for analysis
