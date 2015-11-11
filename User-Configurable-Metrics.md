@@ -1,4 +1,4 @@
-To improve the flexibility of the Perk Evaluator, user may define their own metrics, without needing to modify the Perk Evaluator source code. The Perk Evaluator can calculate these user-defined metrics automatically. A collection of common user-defined metrics is available: [Download metrics](https://github.com/PerkTutor/PythonMetrics/archive/master.zip) (unzip the folder prior to use).
+To improve the flexibility of the Perk Evaluator, user may define their own metrics, without needing to modify the Perk Evaluator source code. The Perk Evaluator can calculate these user-defined metrics automatically and in real-time. A collection of common user-defined metrics is available: [Download metrics](https://github.com/PerkTutor/PythonMetrics/archive/master.zip) (unzip the folder prior to use).
 
 ### Python Metric Script Interface
 Each user-configurable metric must be defined in a single python script and follow the template below. The class must define all of these methods. See http://www.github.com/PerkTutor/PythonMetrics for examples.
@@ -9,20 +9,24 @@ class PerkEvaluatorMetric:
 
   def __init__( self ):
     # Constructor
-    # Any initialization requiring the tissue model should be done in the Initialize method
+    # Any anatomy-independent initialization should be done here
   
+  @staticmethod
   def GetMetricName( self ):
     # Return the name of the metric (string)
     
+  @staticmethod
   def GetMetricUnit( self ):
     # Return the unit of the metric (string)
     
+  @staticmethod
   def GetAcceptedTransformRoles( self ):
     # Return a list of strings indicating the transform roles accepted by the metric
     # Metric will only be computed for the transform roles which it accepts
     
+  @staticmethod
   def GetRequiredAnatomyRoles( self ):
-    # Return a list of strings indicating the anatomy roles required by the metric
+    # Return a dictionary of strings indicating the anatomy roles required by the metric and allowable node types
     # Metric will only be calculated if all of the anatomy roles it requires are fulfilled
 
   def AddAnatomyRole( self, role, node ):
@@ -30,23 +34,14 @@ class PerkEvaluatorMetric:
     # role is a string indicating the role the anatomy node should fulfill
     # node is a vtkMRMLNode which plays the role of an anatomy
     
-  def Initialize( self, tissueNode ):
-    # Do any initialization for the metric here
-    # tissueNode should contain a reference to a vtkMRMLModelNode which is the tissue model (may be null)
-    
   def AddTimestamp( self, time, matrix, point ):
     # What to do every time a new time and matrix is added
     # time is the timestamp associated with the matrix
     # matrix is a vtkMatrix4x4 that is the current tool transform
     # point is a four element vector containing the tool position in first three elements (for convenience)
     
-  def Finalize( self ):
-    # Do any final calculations for the metric here
-    # Do any computationally expensive calculations here (since this will be called exactly once)
-    
   def GetMetric( self ):
-    # Return the metric value (double)
-    # Any computationally expensive calculations should be done in the Finalize method
+    # Return the metric value (double or string)
 ```
 
 
