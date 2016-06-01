@@ -12,20 +12,20 @@ class PerkEvaluatorMetric:
     # Any anatomy-independent initialization should be done here
   
   @staticmethod
-  def GetMetricName( self ):
+  def GetMetricName():
     # Return the name of the metric (string)
     
   @staticmethod
-  def GetMetricUnit( self ):
+  def GetMetricUnit():
     # Return the unit of the metric (string)
     
   @staticmethod
-  def GetAcceptedTransformRoles( self ):
+  def GetAcceptedTransformRoles():
     # Return a list of strings indicating the transform roles accepted by the metric
     # Metric will only be computed for the transform roles which it accepts
     
   @staticmethod
-  def GetRequiredAnatomyRoles( self ):
+  def GetRequiredAnatomyRoles():
     # Return a dictionary of strings indicating the anatomy roles required by the metric and allowable node types
     # Metric will only be calculated if all of the anatomy roles it requires are fulfilled
 
